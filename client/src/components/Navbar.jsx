@@ -30,7 +30,7 @@ const Navbar = () => {
       <Link to="/tasks " className="font-medium text-[22px] text-[#292929]">
         All Tasks
       </Link>
-    ) : location.pathname === "/edit" ? (
+    ) : location.pathname === "/edit/:id" ? (
       <Link to="/tasks " className="font-medium text-[22px] text-[#292929]">
         All Tasks
       </Link>
